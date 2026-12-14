@@ -1,0 +1,14 @@
+# Compiled binaries and libraries
+*.exe
+*.o
+*.dll
+MiniPaint
+
+# Generated paintings
+painting_*.bmp
+
+# IDE & clangd cache
+.cache/
+.vscode/
+.clangd
+compile_commands.json
